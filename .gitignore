@@ -1,4 +1,66 @@
-pandas
-matplotlib
-reportlab
-numpy
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# Python Distribution
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Generated Reports
+outputs/*.pdf
+
+# Generated Images
+outputs/*.png
+
+# Generated CSV Data
+data/*.csv
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Environment Variables
+.env
+
+# Coverage Reports
+.coverage
+htmlcov/
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+
+# Runtime Files
+*.pid
+*.seed
+
+# Streamlit Cache (future use)
+.streamlit/
+
+# Node Modules (future dashboard expansion)
+node_modules/
